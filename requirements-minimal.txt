@@ -1,0 +1,5 @@
+# Minimal requirements for SageMaker HuggingFace Model Deployment
+# This is the absolute minimum needed to run the deployment and invocation scripts
+
+boto3==1.43.0
+numpy==1.26.4

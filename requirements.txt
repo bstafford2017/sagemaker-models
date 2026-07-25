@@ -1,0 +1,14 @@
+# Requirements for SageMaker HuggingFace Model Deployment
+# Generated on 2026-07-25
+# Python 3.12 compatible
+
+# Core AWS dependencies
+boto3==1.43.0
+botocore==1.43.0
+
+# Numerical computing for embeddings
+numpy==1.26.4
+
+# SageMaker SDK (optional - only needed for helper functions)
+# The deployment uses boto3 directly, so this is not strictly required
+sagemaker==3.16.0

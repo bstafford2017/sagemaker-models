@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 *)",
+      "Bash(pip install *)",
+      "Bash(aws sagemaker describe-endpoint *)",
+      "Bash(aws sagemaker *)"
+    ]
+  }
+}

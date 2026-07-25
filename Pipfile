@@ -1,0 +1,14 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+boto3 = "==1.43.0"
+numpy = "==1.26.4"
+
+[dev-packages]
+sagemaker = "==3.16.0"
+
+[requires]
+python_version = "3.12"
